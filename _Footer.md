@@ -20,7 +20,7 @@
 
 - Achieving an optimal reach of clients for the freelancer.
 
-- Product What product is it? What makes it stand out? Is it feasible to develop the product?
+## Product What product is it? What makes it stand out? Is it feasible to develop the product?
 
 - A web catalog that enables the segmentation of services and categorizes them based on their geolocation.
 
