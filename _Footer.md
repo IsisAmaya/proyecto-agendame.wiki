@@ -8,7 +8,7 @@
 
 - The general public in need of acquiring any of the services offered by freelancers.
 
-- Individuals who do not have a registered Tax Identification Number (RUT).
+- Individuals who do not have a _Registro Único Tributario_ (RUT).
 
 ## Needs Which problem does the product solve? What benefict does it provide?
 
