@@ -1,3 +1,16 @@
+## Research
+The original approach of the project is left, but at the same time a new route is explored to solve domestic difficulties of various types that the client may have, framed under the name of assistance services, therefore the focus of the platform is both the freelancer like the costumer.
+
+Orient the service as an "*In Driver*", therefore the freelancers that are available at the moment will appear on a map and the client will be able to visualize in an agile way the service of his need.
+
+Below are various web pages related to the project:
+
+(https://www.taskrabbit.com/) -> Page that works by publishing tasks and offering freelancers. There are other similar alternatives 
+(https://www.claro.com.co/personas/servicios/innovacion/t-resuelve/multiasistencia/) -> Assistance services for different needs, depending on the service is 24 / 7
+(https://vivetranquilo.co/pagina/nosotros) -> Page similar to the previous one
+(https://www.larepublica.co/empresas/por-lo-menos-una-vez-al-ano-las-personas-hacen-reparaciones-a-su-hogar-2247936) -> Possible problem
+
+___
 ##  **Sprint planning** 
 
 ### **Must have**
@@ -37,7 +50,7 @@
 * Android App
 * IOS APP
 
-==== 
+___
 
 ## Functional Requirements Template
 
@@ -65,6 +78,7 @@ photos of previous work| | | |
 | |The system|should|provide the customerwith the ability to search|a bar | | | |
 
 
+___
 
 
 
