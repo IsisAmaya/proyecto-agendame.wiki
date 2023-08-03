@@ -1,3 +1,4 @@
+
 ## Research
 The original approach of the project is left, but at the same time a new route is explored to solve domestic difficulties of various types that the client may have, framed under the name of assistance services, therefore the focus of the platform is both the freelancer like the costumer.
 
