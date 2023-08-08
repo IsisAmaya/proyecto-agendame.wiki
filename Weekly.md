@@ -8,10 +8,12 @@ weekly team meetings
 **Sara:** Define my third co-worker and the problems of the project. 
 
 ### Are there any obstacles in the way?
+
 **Isis:** I don't know anyone in my class, so I don't know who I can best work with.
 
 **Sara:** At the moment I have no obstacles.
 
+___
 
 ## Week 3
 
@@ -24,12 +26,12 @@ weekly team meetings
 
 ### What are you going to do this week?
 
-**Isis:** 
+**Isis:** Talk to my colleagues to update me on the information I missed from the class, and the tasks to do for the next class.
 
 **Sara:** I am going to meet with my colleagues to review the tasks that must be done on the wiki and define the tasks that each one will do.
 
 ### Are there any obstacles in the way?
 
-**Isis:** 
+**Isis:** To do homework, ignorance of what was discussed in class.
 
 **Sara:** Ignorance of Moscow planning and definition of requirements with the template sent by the teacher.
