@@ -15,6 +15,8 @@ weekly team meetings
 
 **Sara:** At the moment I have no obstacles.
 
+**Santiago:** In this time, i don´t see any obstacle.
+
 ___
 
 ## Week 3
@@ -25,6 +27,8 @@ ___
 
 **Sara:** I formed my work team and defined the problems of the project.
 
+**Santiago:** Bring with us a projectmate of another class and start to think in the idea of project.
+
 
 ### What are you going to do this week?
 
@@ -34,8 +38,11 @@ ___
 
 **Santiago:** Meet with my projectmates to start to create the first idea of the development.
 
+
 ### Are there any obstacles in the way?
 
 **Isis:** To do homework, ignorance of what was discussed in class.
 
 **Sara:** Ignorance of Moscow planning and definition of requirements with the template sent by the teacher.
+
+**Santiago:** Don´t understand a lot of the way to do the requirements in the format that they need.
