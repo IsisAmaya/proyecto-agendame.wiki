@@ -7,6 +7,8 @@ weekly team meetings
 
 **Sara:** Define my third co-worker and the problems of the project. 
 
+**Santiago:** Start to think in son requirements that can have our project.
+
 ### Are there any obstacles in the way?
 
 **Isis:** I don't know anyone in my class, so I don't know who I can best work with.
@@ -29,6 +31,8 @@ ___
 **Isis:** Talk to my colleagues to update me on the information I missed from the class, and the tasks to do for the next class.
 
 **Sara:** I am going to meet with my colleagues to review the tasks that must be done on the wiki and define the tasks that each one will do.
+
+**Santiago:** Meet with my projectmates to start to create the first idea of the development.
 
 ### Are there any obstacles in the way?
 
