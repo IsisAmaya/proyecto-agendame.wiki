@@ -42,7 +42,7 @@ ___
 * Service tracking 
 * Search bar
 
-### **Should have**
+### **Could have**
 
 * Payment gateway
 * Internal chat
