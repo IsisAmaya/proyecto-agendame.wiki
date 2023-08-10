@@ -81,6 +81,13 @@ photos of previous work| | | |
 | |The system|should|show |an interactive map| |with available freelancers| |
 | |The system|should|tracking |the service status | | | |
 | |The system|should|provide the customer with the ability to search|a bar | | | |
+|When a user initiates an online payment|The Payment Gateway subsystem|Could|be able to process the payment securely|The payment transaction | | Using encryption and standard security protocols| Whitin 3 minutes|
+|When a user clicks on a chat |The Internal Chat subsystem|Could|Provide users with the ability to send text messages|Text messages | |Messages should support basic formatting ||
+| After a user completes a project with a freelancer|Freelancer Feedback subsystem|Could|be able to allow users to leave feedback on the delivered work|Feedback forms| |Including a mechanism to report inappropriate feedback|Only users who have previously hired the freelancer are allow|
+|After a user completes a service or transaction|User Service History Database|Could|Provide record details of the completed service or transaction|User profile page| |Providing filters to search and sort service history by date, type, or provider||
+|After a user interacts with a freelancer's profile|User's Favorite Freelancers subsystem|Could|be able to allow users to add freelancers to their list of favorites|Favorite freelancers list| |Displaying a heart icon or similar visual indicator on each freelancer's profile||
+
+
 
 
 ___
