@@ -1,4 +1,4 @@
-## domain model
+## Domain model
 
 https://lucid.app/lucidchart/5c56c8e6-9fe2-4bed-bf37-f591872fd898/edit?viewport_loc=66%2C246%2C1586%2C710%2CHWEp-vi-RSFO&invitationId=inv_b8a48a68-0cdd-4656-bb38-64c56242ab65
 
