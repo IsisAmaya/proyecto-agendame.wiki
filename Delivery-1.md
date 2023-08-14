@@ -56,14 +56,14 @@ Agéndame is oriented to two types of target audience. Freelancers are people wi
 
 ### 1.4 Definitions
 
-Service: Action, activity or task carried out by an experienced person with the purpose of satisfying a need, desire, or requirement of another person. 
+**Service:** Action, activity or task carried out by an experienced person with the purpose of satisfying a need, desire, or requirement of another person. 
 
-Support Services: A variety of services provided to help people solve problems or perform specific tasks in situations where outside support is needed in a short period of time. 
+**Support Services:** A variety of services provided to help people solve problems or perform specific tasks in situations where outside support is needed in a short period of time. 
 
-Freelancer: Independent professional who works for himself and offers his skills and services to different clients. 
+**Freelancer:** Independent professional who works for himself and offers his skills and services to different clients. 
 
-Client: Person, who acquires products, services, or advice from another individual, generally in exchange for payment or compensation. 
+**Client:** Person, who acquires products, services, or advice from another individual, generally in exchange for payment or compensation. 
 
-Geolocation: Process to determine and record the precise geographic location of an object or person using different technologies. It involves tracking and recording the geographic position of something on a map. 
+**Geolocation:** Process to determine and record the precise geographic location of an object or person using different technologies. It involves tracking and recording the geographic position of something on a map. 
 
-Contract: A legally binding agreement between two or more parties that establishes the terms and conditions under which a transaction, service, exchange or commitment will take place.  
+**Contract:** A legally binding agreement between two or more parties that establishes the terms and conditions under which a transaction, service, exchange or commitment will take place.  
