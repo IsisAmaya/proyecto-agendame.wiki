@@ -1,1 +1,69 @@
-Coming soon delivery 1 of project Agendame
+# Deliverable 1: Project definition and Software Requirements Specification 
+
+## 1. Introduction 
+
+### 1.1 Purpose
+
+There is no space on the net that provides the appropriate tools to people who, without being linked to a company, can offer assistance services to people in their homes, and no company provides the facility to easily schedule these services, but instead maintains complicated procedures for access them. Therefore, we will develop a website where people can publish the services they offer independently and customers the easiest way to hire them. 
+
+
+### 1.2 Scope
+
+The name of our service is Agendame, a web application that will enable the publication of assistance services to freelancers registered on the platform, these publications can be seen by potential clients who visit Agendame. If the client decides that he is interested in acquiring a specific service, he can do so by reserving during the freelancer's available hours. 
+
+The main benefit of our application is the implementation of a geolocation utility in which the freelancers available at the moment in a general area will be displayed so that clients hire the freelancer near their location. The objective of our service is to give small freelancers from the tertiary sector of the economy the opportunity to promote their work and be able to be hired. Finally, the goal is to ensure that a significant number of small freelancers can provide their support services to potential clients of the platform. 
+
+
+### 1.3 Product Overview 
+
+#### 1.3.1 Product Perspective 
+
+The web application interacts with two external systems to fulfill some functionalities, which are described below. 
+
+**Google Maps Platform:** A set of services and tools offered by Google for developers, allowing the integration of maps and functions in applications, websites, and services. In Agéndame users will see a map provided by google maps platform with a data set on it. 
+
+**Email API:** Allows the automation and management of the process of sending and receiving emails from applications. The email sent from Agéndame will be used to send a security code to clients to confirm the identity of the freelancer at the time they start receiving the service. 
+
+
+The software, in turn, complies with some restrictions for its operation, which are mostly linked to hardware and software limitations. Some restrictions are: The platform cannot be used by more than fifty users simultaneously; External software used for some features must be exclusively free to use; Load times in the app must be less than ten seconds. 
+
+
+#### 1.3.2 Product Functions
+
+The system will recognize two types of users, freelancers and clients, each with different functions that are described below. 
+
+The freelancer has the possibility of making a single publication to present himself as a freelancer with all the services he can perform. He will have a calendar where he will mark the available hours that he manages and in turn will visualize the contracts that he has to carry out. From the requests he has available, the freelancer can decide whether to accept or reject the service request. 
+
+The client can navigate through an interface where the freelancers will be displayed along with the services. In the interface the client can classify and filter each publication. The client has a second interface where a map with different points representing each available freelancer will be observed, so the client can hire the freelancer closest to the location or general area of it. 
+
+In addition to having functions, freelancers and clients have conditions to perform certain actions within the platform. The freelancer must confirm her identity by completing a form provided by the platform. To contract the service of a freelancer, the client must do so by reserving a space in the freelancer's schedule and sending the request, and in the event of a service cancellation, the client must do so at least 2 hours in advance of the Estimated time for the start of the service.   
+
+
+
+#### 1.3.3 User Characteristics
+
+Agéndame is oriented to two types of target audience. Freelancers are people with knowledge and experience in the different areas covered by assistance services, for example plumbing, carpentry, painting, etc. They work independently providing services in the areas described above. The clients are people ranging from young adults to the elderly who have a minor need that they must solve quickly, for example, fix the sink, fix the door lock, or walk the dog, etc.  
+
+
+#### 1.3.4 Limitations 
+
+**Safety and security considerations:** Agéndame takes the necessary measures to guarantee the safety of its clients at the time of contracting a service, but it is not possible to guarantee one hundred percent of their security, therefore the client must take their own actions for your safety and care. 
+
+**Criticality of the application:** In the event of a critical failure in the web application, it must be considered that it does not have sufficient resources to resolve it in an adequate time, therefore, the web application may be down for a long time. 
+
+**Regulatory policies:** Standard regulations defined by the Colombian state, Personal Data Protection Law, Law 1581 of 2012, apply. 
+
+
+### 1.4 Definitions
+
+Service: Action, activity or task carried out by an experienced person with the purpose of satisfying a need, desire, or requirement of another person. 
+
+Support Services: A variety of services provided to help people solve problems or perform specific tasks in situations where outside support is needed in a short period of time. 
+
+Freelancer: Independent professional who works for himself and offers his skills and services to different clients. 
+
+Client: Person, who acquires products, services, or advice from another individual, generally in exchange for payment or compensation. 
+
+Geolocation: Process to determine and record the precise geographic location of an object or person using different technologies. It involves tracking and recording the geographic position of something on a map. 
+
+Contract: A legally binding agreement between two or more parties that establishes the terms and conditions under which a transaction, service, exchange or commitment will take place.  
