@@ -110,45 +110,45 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 
 ####3.2. Funtions
 
-**FR01:** The system shall show available freelancer information such as personal information, assistance support category, location and availability. 
+* **FR01:** The system shall show available freelancer information such as personal information, assistance support category, location and availability. 
 
-**FR02:** The system shall show the closest available freelancer. 
+* **FR02:** The system shall show the closest available freelancer. 
 
-**FR03:** The system shall provide the customer with the ability to filter by type of service. 
+* **FR03:** The system shall provide the customer with the ability to filter by type of service. 
 
-**FR04:** The system shall create an account type freelancer with private data. 
+* **FR04:** The system shall create an account type freelancer with private data. 
 
-**FR05:** The system shall create an account type customer with private data. 
+* **FR05:** The system shall create an account type customer with private data. 
 
-**FR05:** The system shall create an account type administrator with private data. 
+* **FR05:** The system shall create an account type administrator with private data. 
 
-**FR06:** The system shall provide the freelancer with the ability to upload photos of previous work. 
+* **FR06:** The system shall provide the freelancer with the ability to upload photos of previous work. 
 
-**FR07:** The system shall provide the customer with the ability to create an order with date, place and freelancer. 
+* **FR07:** The system shall provide the customer with the ability to create an order with date, place and freelancer. 
 
-**FR08:** The system shall provide the customer with the ability to create an order with date, place and freelancer. 
+* **FR08:** The system shall provide the customer with the ability to create an order with date, place and freelancer. 
 
-**FR09:** The system shall provide the customer with the ability to cancel an order with date, place and freelancer. 
+* **FR09:** The system shall provide the customer with the ability to cancel an order with date, place and freelancer. 
 
-**FR10:** The system shall provide the customer with the ability to rate service with optional feedback. 
+* **FR10:** The system shall provide the customer with the ability to rate service with optional feedback. 
 
-**FR11:** The system shall show dashboard analytics. 
+* **FR11:** The system shall show dashboard analytics. 
 
-**FR12:** The system should provide the user with the ability to reset password with the user email. 
+* **FR12:** The system should provide the user with the ability to reset password with the user email. 
 
-**FR13:** The system should be able to allow management from Django admin. 
+* **FR13:** The system should be able to allow management from Django admin. 
 
-**FR14:** After user registers, the system should provide the user with the ability to sign in an account. 
+* **FR14:** After user registers, the system should provide the user with the ability to sign in an account. 
 
-**FR15:** The system should be able to send from user account notification confirmation or cancellation or reservation with service information. 
+* **FR15:** The system should be able to send from user account notification confirmation or cancellation or reservation with service information. 
 
-**FR16:** The system should show an interactive map with available freelancers. 
+* **FR16:** The system should show an interactive map with available freelancers. 
 
-**FR17:** The should tracking the service status. 
+* **FR17:** The should tracking the service status. 
 
-**FR18:** The system should provide the customer with the ability to search for a bar. 
+* **FR18:** The system should provide the customer with the ability to search for a bar. 
 
-**FR19:** After a user completes a service or transaction the user service history database could provide record details of the completed service or transaction user profile page providing filters to search and sort service history by date, type, or provider. 
+* **FR19:** After a user completes a service or transaction the user service history database could provide record details of the completed service or transaction user profile page providing filters to search and sort service history by date, type, or provider. 
 
 **FR20:** After a user interacts with a freelancer's profile, the user's favorite freelancers subsystem could be able to allow users to add freelancers to their list of favorites, the favorite freelancers list displaying a heart icon or similar visual indicator on each freelancer's profile. 
 
