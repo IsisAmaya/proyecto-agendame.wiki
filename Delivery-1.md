@@ -130,5 +130,10 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 
 ![image](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/1a61f8ef-7636-44e7-96b1-7e9dd645d0ee)
 
+## 4. Video
+
+## 5. Project management
+
+**GitHub repository link:** https://github.com/IsisAmaya/proyecto-agendame.git 
 
 
