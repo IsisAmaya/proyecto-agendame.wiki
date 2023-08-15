@@ -150,7 +150,7 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 
 * **FR19:** After a user completes a service or transaction the user service history database could provide record details of the completed service or transaction user profile page providing filters to search and sort service history by date, type, or provider. 
 
-**FR20:** After a user interacts with a freelancer's profile, the user's favorite freelancers subsystem could be able to allow users to add freelancers to their list of favorites, the favorite freelancers list displaying a heart icon or similar visual indicator on each freelancer's profile. 
+* **FR20:** After a user interacts with a freelancer's profile, the user's favorite freelancers subsystem could be able to allow users to add freelancers to their list of favorites, the favorite freelancers list displaying a heart icon or similar visual indicator on each freelancer's profile. 
 
 #### 3.3 External interfaces
 
