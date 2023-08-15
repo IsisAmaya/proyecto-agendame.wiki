@@ -92,29 +92,29 @@ The focus of Agenda is to solve the problems that arise in a home through the pr
 
 #### 3.1 External interfaces
 
-** Sending emails for authentication and notification of requests:** This external interface combines user authentication and request notification into a simple and efficient experience. Users can authenticate their credentials, then schedule appointments by selecting date and time, and receive appointment confirmations via email. 
+**Sending emails for authentication and notification of requests:** This external interface combines user authentication and request notification into a simple and efficient experience. Users can authenticate their credentials, then schedule appointments by selecting date and time, and receive appointment confirmations via email. 
 
 The most widely used communication protocol between an API and a web page for sending emails is the Hypertext Transfer Protocol (HTTP) or its secure version, the Hypertext Transfer Protocol Secure (HTTPS). 
 
 For example: Mailjet and Elastic Email. 
 
-** Geolocation interface to find nearby people: ** The website takes advantage of geolocation to provide a personalized experience. By using this feature, you will be able to find freelancers closest to your current location. 
+**Geolocation interface to find nearby people: ** The website takes advantage of geolocation to provide a personalized experience. By using this feature, you will be able to find freelancers closest to your current location. 
 	 
 The communication protocol used between a geolocation API and a web page is the Hypertext Transfer Protocol (HTTP) or its secure variant, the Hypertext Transfer Protocol Secure (HTTPS). 	 
 
 For example: Google Maps Platform, Algolia Places API and Mapbox Geocoding API. 
 
-**MongoDB: ** Allows you to access, store and manage data. 
+**MongoDB:** Allows you to access, store and manage data. 
 
 Django does not offer native support for MongoDB, third-party libraries and engines can be used to enable communication. Some of the popular libraries that allow Django to integrate with MongoDB are "djongo" and "mongoengine".
 
 #### 3.3 External interfaces
 
-**UR01: **The system must be available when needed.
-**UR02: **The system must be easy to use and understand.
-**UR03: **The system must be easy to maintain and update.
-**UR04: **The system must have a very well-located navigation bar which will be visible to the user as soon as they enter the web.
-**UR05: **The system must provide error messages that are informative and end user oriented.
+**UR01:**The system must be available when needed.
+**UR02:**The system must be easy to use and understand.
+**UR03:**The system must be easy to maintain and update.
+**UR04:**The system must have a very well-located navigation bar which will be visible to the user as soon as they enter the web.
+**UR05:**The system must provide error messages that are informative and end user oriented.
 
 #### 3.5 External interfaces
 
@@ -124,6 +124,7 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 * The system must perform queries based on the user's location. 
 * The system must allow control of the accounts created. 
 
-![](C:\Users\smcardonav\Documents\modelo_dominio.png)
+![image](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/1a61f8ef-7636-44e7-96b1-7e9dd645d0ee)
+
 
 
