@@ -92,16 +92,15 @@ photos of previous work| | | |
 
 
 
-
 ___
 
-## vision board
+## Vision Board
 
-## Vision What is your motivation for creating the product? Which positive change should it birng about?
+### Vision What is your motivation for creating the product? Which positive change should it birng about?
 
 - Is a service for the general public who has to look for prompt assistance with various services(plumber, carpenter, etc.). It is called "Agendame" and is a web-based application that provides efficient scheduling of appointments. Unlike traditional methods, our service offers a streamlined and user-friendly and quickly platform for both service providers and seekers.
 
-## Target Group Who are the ntarget customers and users?
+### Target Group Who are the target customers and users?
 
 - Individuals belonging to the tertiary sector of the economy, specifically those who provide one on one services, such as private tutors, barbers, stylists, painters, or plumbers.
 
@@ -109,7 +108,7 @@ ___
 
 - Individuals who do not have a registered Tax Identification Number (RUT).
 
-## Needs Which problem does the product solve? What benefict does it provide?
+### Needs Which problem does the product solve? What benefit does it provide?
 
 - Connecting an individual in need of a service with a specialist who provides it.
 
@@ -125,7 +124,7 @@ ___
 
 - We provide a more personalized approach regarding the services that, yes, through market research, our product faces limited competition and also addresses a very common issue – finding swift solutions to unforeseen problems or making service appointments more easily in one-on-one scenarios.
 
-## Business Goals How is the product going to benefit the users?
+### Business Goals How is the product going to benefit the users?
 
 - Achieve enhanced visibility, enabling freelancers to experience an increase in service provision.
 
