@@ -165,15 +165,12 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 **UR05:** The system must provide error messages that are informative and end user oriented.
 
 #### 3.4. Performance requirements
-The home page should load Whitin 3 seconds under normal network. 
 
-Search results should be displayed whitin 2 seconds of submitting a query. 
-
-Login processes should be complete within 5 seconds. 
-
-The number of terminals to be supported is 1000. 
-
-The number of simultaneous users to be supported is 50. 
+* The home page should load Whitin 3 seconds under normal network. 
+*Search results should be displayed whitin 2 seconds of submitting a query. 
+*Login processes should be complete within 5 seconds. 
+*The number of terminals to be supported is 1000. 
+*The number of simultaneous users to be supported is 50. 
 
 #### 3.5 External interfaces
 
@@ -182,6 +179,16 @@ The number of simultaneous users to be supported is 50.
 * The system will repeatedly consult the database to read information. 
 * The system must perform queries based on the user's location. 
 * The system must allow control of the accounts created. 
+
+#### 3.6 Desing constraints
+
+* The application must be supported in Django. 
+* Application must use SQLite and MongoDB as main databases. 
+* The system must be compatibility with multiple browsers and devices. 
+* Must have the implementation of encryption to ensure user data communications security. 
+* Desing the application architecture to handle potential growth in the number of users and services. 
+* The design of the application and services must be using the official colors of Agendame. 
+* Must be a well-documented design to facilitate future updates and enhancements. 
 
 ![image](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/1a61f8ef-7636-44e7-96b1-7e9dd645d0ee)
 
