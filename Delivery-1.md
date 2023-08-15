@@ -98,7 +98,7 @@ The most widely used communication protocol between an API and a web page for se
 
 For example: Mailjet and Elastic Email. 
 
-**Geolocation interface to find nearby people: ** The website takes advantage of geolocation to provide a personalized experience. By using this feature, you will be able to find freelancers closest to your current location. 
+**Geolocation interface to find nearby people:** The website takes advantage of geolocation to provide a personalized experience. By using this feature, you will be able to find freelancers closest to your current location. 
 	 
 The communication protocol used between a geolocation API and a web page is the Hypertext Transfer Protocol (HTTP) or its secure variant, the Hypertext Transfer Protocol Secure (HTTPS). 	 
 
@@ -111,9 +111,13 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 #### 3.3 External interfaces
 
 **UR01:**The system must be available when needed.
+
 **UR02:**The system must be easy to use and understand.
+
 **UR03:**The system must be easy to maintain and update.
+
 **UR04:**The system must have a very well-located navigation bar which will be visible to the user as soon as they enter the web.
+
 **UR05:**The system must provide error messages that are informative and end user oriented.
 
 #### 3.5 External interfaces
