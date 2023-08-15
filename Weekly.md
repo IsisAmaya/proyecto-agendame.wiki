@@ -46,3 +46,35 @@ ___
 **Sara:** Ignorance of Moscow planning and definition of requirements with the template sent by the teacher.
 
 **Santiago:** Don´t understand a lot of the way to do the requirements in the format that they need.
+
+___
+
+## Week 4
+
+### What did you do last week?
+
+**Isis:** 
+
+**Sara:** I defined the points with my colleagues from delivery 1.
+
+**Santiago:** 
+
+
+### What are you going to do this week?
+
+**Isis:** 
+
+**Sara:** I am going to do my delivery points 1.
+
+**Santiago:** 
+
+
+### Are there any obstacles in the way?
+
+**Isis:** 
+
+**Sara:** I do not understand in some cases what should I do.
+
+**Santiago:**
+
+
