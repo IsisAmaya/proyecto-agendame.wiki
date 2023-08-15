@@ -70,7 +70,9 @@ Agéndame is oriented to two types of target audience. Freelancers are people wi
 
 
 
-## 2. ReferencesThe focus of Agenda is to solve the problems that arise in a home through the provision of services by experienced and certified people who work independently, therefore this approach is strengthened below with the presentation of several related references.
+## 2. References
+
+The focus of Agenda is to solve the problems that arise in a home through the provision of services by experienced and certified people who work independently, therefore this approach is strengthened below with the presentation of several related references.
 
 (https://www.taskrabbit.com/) -> Page that works by publishing tasks and offering freelancers. There are other similar alternatives
 
