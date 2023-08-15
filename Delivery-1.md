@@ -67,3 +67,24 @@ Agéndame is oriented to two types of target audience. Freelancers are people wi
 **Geolocation:** Process to determine and record the precise geographic location of an object or person using different technologies. It involves tracking and recording the geographic position of something on a map. 
 
 **Contract:** A legally binding agreement between two or more parties that establishes the terms and conditions under which a transaction, service, exchange or commitment will take place.  
+
+
+
+## 2. ReferencesThe focus of Agenda is to solve the problems that arise in a home through the provision of services by experienced and certified people who work independently, therefore this approach is strengthened below with the presentation of several related references.
+
+(https://www.taskrabbit.com/) -> Page that works by publishing tasks and offering freelancers. There are other similar alternatives
+
+(https://www.claro.com.co/personas/servicios/innovacion/t-resuelve/multiasistencia/) -> Assistance services for different needs, depending on the service is 24 / 7
+
+(https://vivetranquilo.co/pagina/nosotros) -> Page similar to the previous one
+
+(https://www.larepublica.co/empresas/por-lo-menos-una-vez-al-ano-las-personas-hacen-reparaciones-a-su-hogar-2247936) -> Problem
+
+(https://www.interempresas.net/Rehabilitacion/Articulos/462690-contratacion-de-servicios-para-hogar-a-traves-de-internet-aumenta-en-ultimo-trimestre.html) -> Statistics and data on the hiring through the internet of a professional for home services
+
+(https://www.timbrit.com.co/) -> Web page with the most similar concept to Agéndame
+
+(https://www.eleconomista.es/actualidad/noticias/12117240/01/23/Timbrit-llega-a-Zaragoza-con-su-app-de-servicios-para-el-mantenimiento-y-la-reforma-del-hogar-.html) -> Article about the previous web page
+
+
+
