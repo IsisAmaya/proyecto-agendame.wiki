@@ -108,6 +108,50 @@ For example: Google Maps Platform, Algolia Places API and Mapbox Geocoding API.
 
 Django does not offer native support for MongoDB, third-party libraries and engines can be used to enable communication. Some of the popular libraries that allow Django to integrate with MongoDB are "djongo" and "mongoengine".
 
+####3.2. Funtions
+
+**FR01:** The system shall show available freelancer information such as personal information, assistance support category, location and availability. 
+
+**FR02:** The system shall show the closest available freelancer. 
+
+**FR03:** The system shall provide the customer with the ability to filter by type of service. 
+
+**FR04:** The system shall create an account type freelancer with private data. 
+
+**FR05:** The system shall create an account type customer with private data. 
+
+**FR05:** The system shall create an account type administrator with private data. 
+
+**FR06:** The system shall provide the freelancer with the ability to upload photos of previous work. 
+
+**FR07:** The system shall provide the customer with the ability to create an order with date, place and freelancer. 
+
+**FR08:** The system shall provide the customer with the ability to create an order with date, place and freelancer. 
+
+**FR09:** The system shall provide the customer with the ability to cancel an order with date, place and freelancer. 
+
+**FR10:** The system shall provide the customer with the ability to rate service with optional feedback. 
+
+**FR11:** The system shall show dashboard analytics. 
+
+**FR12:** The system should provide the user with the ability to reset password with the user email. 
+
+**FR13:** The system should be able to allow management from Django admin. 
+
+**FR14:** After user registers, the system should provide the user with the ability to sign in an account. 
+
+**FR15:** The system should be able to send from user account notification confirmation or cancellation or reservation with service information. 
+
+**FR16:** The system should show an interactive map with available freelancers. 
+
+**FR17:** The should tracking the service status. 
+
+**FR18:** The system should provide the customer with the ability to search for a bar. 
+
+**FR19:** After a user completes a service or transaction the user service history database could provide record details of the completed service or transaction user profile page providing filters to search and sort service history by date, type, or provider. 
+
+**FR20:** After a user interacts with a freelancer's profile, the user's favorite freelancers subsystem could be able to allow users to add freelancers to their list of favorites, the favorite freelancers list displaying a heart icon or similar visual indicator on each freelancer's profile. 
+
 #### 3.3 External interfaces
 
 **UR01:** The system must be available when needed.
@@ -119,6 +163,17 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 **UR04:** The system must have a very well-located navigation bar which will be visible to the user as soon as they enter the web.
 
 **UR05:** The system must provide error messages that are informative and end user oriented.
+
+#### 3.4. Performance requirements
+The home page should load Whitin 3 seconds under normal network. 
+
+Search results should be displayed whitin 2 seconds of submitting a query. 
+
+Login processes should be complete within 5 seconds. 
+
+The number of terminals to be supported is 1000. 
+
+The number of simultaneous users to be supported is 50. 
 
 #### 3.5 External interfaces
 
