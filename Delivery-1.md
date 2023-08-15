@@ -90,7 +90,7 @@ The focus of Agenda is to solve the problems that arise in a home through the pr
 
 ## 3. Specific requirements
 
-#### 3.1 External interfaces
+### 3.1 External interfaces
 
 **Sending emails for authentication and notification of requests:** This external interface combines user authentication and request notification into a simple and efficient experience. Users can authenticate their credentials, then schedule appointments by selecting date and time, and receive appointment confirmations via email. 
 
@@ -108,7 +108,7 @@ For example: Google Maps Platform, Algolia Places API and Mapbox Geocoding API.
 
 Django does not offer native support for MongoDB, third-party libraries and engines can be used to enable communication. Some of the popular libraries that allow Django to integrate with MongoDB are "djongo" and "mongoengine".
 
-#### 3.2. Funtions
+### 3.2. Funtions
 
 * **FR01:** The system shall show available freelancer information such as personal information, assistance support category, location and availability. 
 
@@ -152,7 +152,7 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 
 * **FR20:** After a user interacts with a freelancer's profile, the user's favorite freelancers subsystem could be able to allow users to add freelancers to their list of favorites, the favorite freelancers list displaying a heart icon or similar visual indicator on each freelancer's profile. 
 
-#### 3.3 External interfaces
+### 3.3 Usability requirements
 
 **UR01:** The system must be available when needed.
 
@@ -164,7 +164,7 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 
 **UR05:** The system must provide error messages that are informative and end user oriented.
 
-#### 3.4. Performance requirements
+### 3.4. Performance requirements
 
 * The home page should load Whitin 3 seconds under normal network. 
 *Search results should be displayed whitin 2 seconds of submitting a query. 
@@ -172,7 +172,7 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 *The number of terminals to be supported is 1000. 
 *The number of simultaneous users to be supported is 50. 
 
-#### 3.5 External interfaces
+### 3.5 External interfaces
 
 * The system must be able to search for all available freelancers and show it to the user. 
 * The system must allow the eliminating, modifying and creating new categories of assistance services. 
@@ -180,7 +180,7 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 * The system must perform queries based on the user's location. 
 * The system must allow control of the accounts created. 
 
-#### 3.6 Desing constraints
+### 3.6 Desing constraints
 
 * The application must be supported in Django. 
 * Application must use SQLite and MongoDB as main databases. 
