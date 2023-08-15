@@ -1,6 +1,6 @@
 ## Domain model
 
-https://lucid.app/lucidchart/5c56c8e6-9fe2-4bed-bf37-f591872fd898/edit?viewport_loc=66%2C246%2C1586%2C710%2CHWEp-vi-RSFO&invitationId=inv_b8a48a68-0cdd-4656-bb38-64c56242ab65
+![image](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/aa60d2f7-7062-4b11-97fe-e9fab5081827)
 
 ## Research
 The original approach of the project is left, but at the same time a new route is explored to solve domestic difficulties of various types that the client may have, framed under the name of assistance services, therefore the focus of the platform is both the freelancer like the costumer.
