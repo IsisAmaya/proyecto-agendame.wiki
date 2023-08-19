@@ -7,7 +7,7 @@ weekly team meetings
 
 **Sara:** Define my third co-worker and the problems of the project. 
 
-**Santiago:** Start to think in son requirements that can have our project.
+**Santiago:** i start to think in son requirements that can have our project.
 
 ### Are there any obstacles in the way?
 
@@ -27,7 +27,7 @@ ___
 
 **Sara:** I formed my work team and defined the problems of the project.
 
-**Santiago:** Bring with us a projectmate of another class and start to think in the idea of project.
+**Santiago:** I'll bring with us a projectmate of another class and start to think in the idea of project.
 
 
 ### What are you going to do this week?
@@ -36,7 +36,7 @@ ___
 
 **Sara:** I am going to meet with my colleagues to review the tasks that must be done on the wiki and define the tasks that each one will do.
 
-**Santiago:** Meet with my projectmates to start to create the first idea of the development.
+**Santiago:** I'll meet with my projectmates to start to create the first idea of the development.
 
 
 ### Are there any obstacles in the way?
@@ -45,7 +45,7 @@ ___
 
 **Sara:** Ignorance of Moscow planning and definition of requirements with the template sent by the teacher.
 
-**Santiago:** Don´t understand a lot of the way to do the requirements in the format that they need.
+**Santiago:** I don´t understand a lot of the way to do the requirements in the format that they need.
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 **Sara:** I defined the points with my colleagues from delivery 1.
 
-**Santiago:** 
+**Santiago:** I defined with my mates what part going to do each of us.
 
 
 ### What are you going to do this week?
@@ -66,7 +66,7 @@ ___
 
 **Sara:** I am going to do my delivery points 1.
 
-**Santiago:** 
+**Santiago:** I'm going to develop my part of delivery 1
 
 
 ### Are there any obstacles in the way?
@@ -75,6 +75,40 @@ ___
 
 **Sara:** I do not understand in some cases what should I do.
 
-**Santiago:**
+**Santiago:** I don't undertand some concepts about requirements.
+
+___
+
+## Week 5
+
+### What did you do last week?
+
+**Isis:** 
+
+**Sara:** 
+
+**Santiago:** I done the parts 3.2, 3.4 and 3.6 of delivery 1.
+
+
+### What are you going to do this week?
+
+**Isis:** 
+
+**Sara:** 
+
+**Santiago:** 
+
+
+### Are there any obstacles in the way?
+
+**Isis:** 
+
+**Sara:**
+
+**Santiago:** 
+
+
+
+
 
 
