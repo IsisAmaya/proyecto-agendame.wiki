@@ -53,7 +53,7 @@ ___
 
 ### What did you do last week?
 
-**Isis:** 
+**Isis:** define the work of each one in delivery 1 of the project.
 
 **Sara:** I defined the points with my colleagues from delivery 1.
 
@@ -62,7 +62,7 @@ ___
 
 ### What are you going to do this week?
 
-**Isis:** 
+**Isis:** Start working on point 1 of the delivery and develop the demo.
 
 **Sara:** I am going to do my delivery points 1.
 
@@ -71,11 +71,11 @@ ___
 
 ### Are there any obstacles in the way?
 
-**Isis:** 
+**Isis:** Some points of delivery 1 are confusing and unclear.
 
 **Sara:** I do not understand in some cases what should I do.
 
-**Santiago:** I don't undertand some concepts about requirements.
+**Santiago:** I don't understand some concepts about requirements.
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 ### What did you do last week?
 
-**Isis:** 
+**Isis:** Complete my part of the work on installment 1 and start developing my part of the demo.
 
 **Sara:** 
 
@@ -92,7 +92,7 @@ ___
 
 ### What are you going to do this week?
 
-**Isis:** 
+**Isis:** Meet with my teammates to record the video needed for delivery 1.
 
 **Sara:** 
 
