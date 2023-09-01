@@ -1,8 +1,3 @@
-## Domain model
-
-![image](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/aa60d2f7-7062-4b11-97fe-e9fab5081827)
-
-___
 
 ## Research
 The original approach of the project is left, but at the same time a new route is explored to solve domestic difficulties of various types that the client may have, framed under the name of assistance services, therefore the focus of the platform is both the freelancer like the costumer.
@@ -135,6 +130,16 @@ ___
 - Both the freelancer and the end-user will save time in service scheduling/reservation due to a synchronized calendar between them.
 
 - Freelancers will have a system that allows them to offer their services in predetermined locations.
+
+___
+
+## Domain model
+
+![image](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/aa60d2f7-7062-4b11-97fe-e9fab5081827)
+
+___
+
+## Deployment diagram 
 
 
 
