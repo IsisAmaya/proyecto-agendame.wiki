@@ -112,7 +112,7 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 
 * **FR01:** The system shall show available freelancer information such as personal information, assistance support category, location and availability. 
 
-* **FR02:** The system shall show the closest available freelancer. 
+* **FR02:** El sistema debe de dar la habilidad al freelancer de administrar su perfil. 
 
 * **FR03:** The system shall provide the customer with the ability to filter by type of service. 
 
