@@ -124,7 +124,9 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 
 * **FR06:** The system shall provide the freelancer with the ability to upload photos of previous work. 
 
-* **FR07:** El usuario tiene la habilidad de ver la agenda del freelancer. 
+* **FR07:** El freelancer tiene la habilidad de ver su disponibilidad.
+ 
+* **FR07.555:** El freelancer tiene la habilidad de modificar su disponibilidad. 
 
 * **FR08:** The system shall provide the customer with the ability to create an order with date, place and freelancer. 
 
