@@ -1,0 +1,21 @@
+## Delivery 1
+
+### What should we continue doing(best practices)?
+
+We should continue to develop functional prototypes
+We should continue to get the graphic good practices
+We should continue with our commitment
+We should continue dedicating the time that we are dedicating now in the project
+
+
+### What should we start doing(process improvements)?
+
+We should start to define more meetings to do a better coworking
+We should to do all reference to the backend of the web aplication in english
+We should do control of the orthography
+We should talk about the differences between or application and others and do a better explain of our value in the piches
+
+
+### What should we stop doing(process issues ans bottlenecks)?
+
+we should stop assigning tasks that are very dependent on each other, and therefore a member has to wait for the work of another member, unable to use their time efficiently
