@@ -110,49 +110,45 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 
 ### 3.2. Funtions
 
-* **FR01:** The system shall show available freelancer information such as personal information, assistance support category, location and availability. 
+* **FR01:** The system shall provide the customer with the ability to watch available freelancer information such as personal information, assistance support category, location and availability. 
 
-* **FR02:** El sistema debe de dar la habilidad al freelancer de administrar su perfil. 
+* **FR02:** The system shall provide the freelancer with the ability to edit their own profile.
 
 * **FR03:** The system shall provide the customer with the ability to filter by type of service. 
 
-* **FR04:** The system shall create an account type freelancer with private data. 
+* **FR04:** The system shall provide the customer with the ability to create an account-type freelancer with confidential data as Id card number, full name, date of birth, email, phone numer, password, and today's picture.
 
-* **FR05:** The system shall create an account type customer with private data. 
+* **FR05:** The system shall provide the customer with the ability to create an account-type customer with confidential data as Id card number, full name, password, email, phone numer, date of birth, and today's picture.
 
-* **FR05:** The system shall create an account type administrator with private data. 
+* **FR06:** The system shall provide the administrator with the ability to create an account-type administrator with private data as Id code, full name, password, email, phone numer, date of birth day, and picture.
 
-* **FR06:** The system shall provide the freelancer with the ability to upload photos of previous work. 
+* **FR07:** The system shall provide the freelancer with the ability to upload photos of previous work. 
 
-* **FR07:** El freelancer tiene la habilidad de ver su disponibilidad.
+* **FR08:** The system shall provide the freelancer with the ability to watch their own availibility.
  
-* **FR07.555:** El freelancer tiene la habilidad de modificar su disponibilidad. 
+* **FR09:** The system shall provide the freelancer with the ability to edit their own availibility.  
 
-* **FR08:** The system shall provide the customer with the ability to create an order with date, place and freelancer. 
+* **FR10:** The system shall provide the customer with the ability to create an order with date, place, and freelancer. 
 
-* **FR09:** The system shall provide the customer with the ability to cancel an order with date, place and freelancer. 
+* **FR11:** The system shall provide the customer with the ability to rate service with optional feedback if and only if the customer has acquired a service from the freelancer.
 
-* **FR10:** The system shall provide the customer with the ability to rate service with optional feedback. 
+* **FR12:** The system shall provie the user with the ability to watch a dashboard analytics of their account.
 
-* **FR11:** The system shall show dashboard analytics. 
+* **FR13:** The system should provide the user with the ability to reset the password with the user's email. 
 
-* **FR12:** The system should provide the user with the ability to reset password with the user email. 
+* **FR14:** The system should provide the administrator with the ability to management the system.
 
-* **FR13:** The system should be able to allow management from Django admin. 
+* **FR15:** After the user registers, the system should provide the user with the ability to sign in to an account. 
 
-* **FR14:** After user registers, the system should provide the user with the ability to sign in an account. 
+* **FR16:** The system should provide the user with the ability to send a notification of confirmation or cancellation or reservation with service information. 
 
-* **FR15:** The system should be able to send from user account notification confirmation or cancellation or reservation with service information. 
+* **FR17:** The system should provide the user with the ability to watch an interactive map with available freelancers. 
 
-* **FR16:** The system should show an interactive map with available freelancers. 
+* **FR18:** The system should tracking the service status. 
 
-* **FR17:** The should tracking the service status. 
+* **FR19:** The system should provide the customer with the ability to search for a bar. 
 
-* **FR18:** The system should provide the customer with the ability to search for a bar. 
-
-* **FR19:** After a user completes a service or transaction the user service history database could provide record details of the completed service or transaction user profile page providing filters to search and sort service history by date, type, or provider. 
-
-* **FR20:** After a user interacts with a freelancer's profile, the user's favorite freelancers subsystem could be able to allow users to add freelancers to their list of favorites, the favorite freelancers list displaying a heart icon or similar visual indicator on each freelancer's profile. 
+* **FR20:** After a user completes a service or transaction the system could provide the user with the ability to search that service in an own history. 
 
 ### 3.3 Usability requirements
 
