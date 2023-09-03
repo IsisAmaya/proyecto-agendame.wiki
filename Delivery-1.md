@@ -132,7 +132,7 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 
 * **FR11:** The system shall provide the customer with the ability to rate service with optional feedback if and only if the customer has acquired a service from the freelancer.
 
-* **FR12:** The system shall provie the user with the ability to watch a dashboard analytics of their account.
+* **FR12:** The system shall provide the user with the ability to watch a dashboard analytics of their account.
 
 * **FR13:** The system should provide the user with the ability to reset the password with the user's email. 
 
