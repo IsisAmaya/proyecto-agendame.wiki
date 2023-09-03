@@ -101,13 +101,72 @@ ___
 
 ### Are there any obstacles in the way?
 
-**Isis:** 
+**Isis:** All I have to do is clear, so I have no obstacles
 
 **Sara:**
 
 **Santiago:** 
 
+___
 
+## Week 6
+
+
+### What did you do last week?
+
+**Isis:** Me and my team completed the first delivery of the project and the pitch together with the support of the demo.
+
+**Sara:** 
+
+**Santiago:** 
+
+
+### What are you going to do this week?
+
+**Isis:** Prepare to do the workshop 2.
+
+**Sara:** 
+
+**Santiago:** 
+
+
+### Are there any obstacles in the way?
+
+**Isis:** Workshop 2 is clear and easy to follow its instructions, ruling out some minor errors presented, I have no obstacles or problems.
+
+**Sara:**
+
+**Santiago:** 
+
+___
+
+## Week 7
+
+### What did you do last week?
+
+**Isis:** 
+
+**Sara:** 
+
+**Santiago:** 
+
+
+### What are you going to do this week?
+
+**Isis:** 
+
+**Sara:** 
+
+**Santiago:** 
+
+
+### Are there any obstacles in the way?
+
+**Isis:** 
+
+**Sara:**
+
+**Santiago:** 
 
 
 
