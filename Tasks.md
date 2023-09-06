@@ -145,6 +145,7 @@ ___
 
 ## RDS diagram 
 
-![imagen](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/e7c50366-f076-4434-81b6-bc154cf0b2bd)
+![imagen](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/0cbee4e5-b9f2-43c5-a03c-2c1d59493c85)
+
 
 
