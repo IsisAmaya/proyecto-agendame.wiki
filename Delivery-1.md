@@ -165,10 +165,10 @@ Django does not offer native support for MongoDB, third-party libraries and engi
 ### 3.4. Performance requirements
 
 * The home page should load Whitin 3 seconds under normal network. 
-*Search results should be displayed whitin 2 seconds of submitting a query. 
-*Login processes should be complete within 5 seconds. 
-*The number of terminals to be supported is 1000. 
-*The number of simultaneous users to be supported is 50. 
+* Search results should be displayed whitin 2 seconds of submitting a query. 
+* Login processes should be complete within 5 seconds. 
+* The number of terminals to be supported is 1000. 
+* The number of simultaneous users to be supported is 50. 
 
 ### 3.5 External interfaces
 
