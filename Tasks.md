@@ -144,8 +144,7 @@ ___
 ![Deployment diagram](https://github.com/IsisAmaya/proyecto-agendame/assets/100328242/bf2569f0-d2f4-4a1f-a1f9-e1a15e47ce86)
 
 ## RDS diagram 
-
-![jpeg](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/cb13effe-71e9-4688-895f-512eda4d3a14)
+![jpeg](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/802f9fb5-75b4-4593-a2f3-b83461485362)
 
 
 
