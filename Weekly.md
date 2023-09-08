@@ -96,7 +96,7 @@ ___
 
 **Sara:** 
 
-**Santiago:** 
+**Santiago:** I´ll do the video for the class with my classmates for delivery 1
 
 
 ### Are there any obstacles in the way?
@@ -105,7 +105,7 @@ ___
 
 **Sara:**
 
-**Santiago:** 
+**Santiago:** Everything is fine.
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 **Sara:** 
 
-**Santiago:** 
+**Santiago:** Think about the first pitch with my classmates to do it together and do it better in the class. 
 
 
 ### What are you going to do this week?
@@ -127,7 +127,7 @@ ___
 
 **Sara:** 
 
-**Santiago:** 
+**Santiago:** distribute the work task and prepare the workshop 2.
 
 
 ### Are there any obstacles in the way?
@@ -136,7 +136,7 @@ ___
 
 **Sara:**
 
-**Santiago:** 
+**Santiago:** Workshop 2 is clear and we already start, i got some question about my part of the work so i´ll do that questions to the subject monitor
 
 ___
 
