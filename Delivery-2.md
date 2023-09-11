@@ -15,11 +15,11 @@
 
 ## 2. Mockups 
 
-[mockup made in Figma](https://www.figma.com/file/uRUsOSvdPhm47xCcw5qpQi/equipo-agendame-team-library?type=design&node-id=2045%3A1711&mode=design&t=SO1EHDnOw9X4WgB2-1)
+[Mockup made in Figma](https://www.figma.com/file/uRUsOSvdPhm47xCcw5qpQi/equipo-agendame-team-library?type=design&node-id=2045%3A1711&mode=design&t=SO1EHDnOw9X4WgB2-1)
 
 ## 3. Repository 
 
-[repository of Agendame](https://github.com/IsisAmaya/proyecto-agendame)
+[Repository of Agendame](https://github.com/IsisAmaya/proyecto-agendame)
 
 ## 4. Video
 
