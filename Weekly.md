@@ -85,7 +85,7 @@ ___
 
 **Isis:** Complete my part of the work on installment 1 and start developing my part of the demo.
 
-**Sara:** 
+**Sara:** Finish my delivery points 3.1,3.3 and 3.5.
 
 **Santiago:** I done the parts 3.2, 3.4 and 3.6 of delivery 1.
 
@@ -94,7 +94,7 @@ ___
 
 **Isis:** Meet with my teammates to record the video needed for delivery 1.
 
-**Sara:** 
+**Sara:** Meet with my colleagues to make the video for delivery 1.
 
 **Santiago:** I´ll do the video for the class with my classmates for delivery 1
 
@@ -103,7 +103,7 @@ ___
 
 **Isis:** All I have to do is clear, so I have no obstacles
 
-**Sara:**
+**Sara:** At the moment everything is fine
 
 **Santiago:** Everything is fine.
 
