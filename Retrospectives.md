@@ -25,3 +25,17 @@
 ### What should we stop doing(process issues ans bottlenecks)?
 
 * We should stop assigning tasks that are very dependent on each other, and therefore a member has to wait for the work of another member, unable to use their time efficiently
+
+## Delivery 2
+
+### What should we continue doing(best practices)?
+* We should continue with our commitment
+
+### What should we start doing(process improvements)?
+* We should do control of the orthography
+* We should improve our team communication.
+* We should define a structure in the programming in order not to damage the work of the other.
+
+### What should we stop doing(process issues ans bottlenecks)?
+* Combine jobs with little time left for delivery
+
