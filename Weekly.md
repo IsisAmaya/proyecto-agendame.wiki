@@ -116,7 +116,7 @@ ___
 
 **Isis:** Me and my team completed the first delivery of the project and the pitch together with the support of the demo.
 
-**Sara:** 
+**Sara:** Delivery 1 is completed
 
 **Santiago:** Think about the first pitch with my classmates to do it together and do it better in the class. 
 
@@ -125,7 +125,7 @@ ___
 
 **Isis:** Prepare to do the workshop 2.
 
-**Sara:** 
+**Sara:** Distribute worshop 2
 
 **Santiago:** distribute the work task and prepare the workshop 2.
 
@@ -134,7 +134,7 @@ ___
 
 **Isis:** Workshop 2 is clear and easy to follow its instructions, ruling out some minor errors presented, I have no obstacles or problems.
 
-**Sara:**
+**Sara:** Everything is clear
 
 **Santiago:** Workshop 2 is clear and we already start, i got some question about my part of the work so i´ll do that questions to the subject monitor
 
