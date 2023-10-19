@@ -12,6 +12,8 @@
 ### Logotype
 ![Logo Azul](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/4d8383e1-3fd0-41bc-82dc-da25651454c4)
 ![Logo Rosado](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/ceac4399-3a06-493e-8005-3747cb906ff3)
+![Logo Azul Plano](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/d0181d41-bd37-4c2f-a9fb-4ab835fecc9e)
+
 
 
 
