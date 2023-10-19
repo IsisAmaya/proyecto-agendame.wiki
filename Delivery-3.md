@@ -16,14 +16,15 @@
 ![Logo Azul Plano](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/d0181d41-bd37-4c2f-a9fb-4ab835fecc9e)
 ![Logo Rosado Plano](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/f5ef3131-b774-4e02-a9a3-8130e98bbe09)
 
-### evident integrated
+### Evident integrated
 
 ![image](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/f46225fd-2fdc-4eb4-b707-243d5426f69b)
 ![image](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/14dedff4-fa81-4127-b9a5-0096c968a2d4)
 ![image](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/1bd01d2e-1e86-4241-9c64-6d5d2aa99012)
 
+### Slogan
 
-
+## "¡Tus tareas, nuestros talentos!"
 
 
 
