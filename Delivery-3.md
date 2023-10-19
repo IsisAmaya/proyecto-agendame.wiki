@@ -8,6 +8,9 @@
 
 ### 1.3 Data Model
 
+![png](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/f30652d6-651a-42ca-8a28-69526f54cfd6)
+
+
 ## 2. Corporate Image
 ### Logotype
 ![Logo Azul](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/4d8383e1-3fd0-41bc-82dc-da25651454c4)
