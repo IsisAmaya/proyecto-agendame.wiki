@@ -27,6 +27,9 @@
 ## "¡Tus tareas, nuestros talentos!"
 
 
+![image](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/a4c89adf-6b81-426d-b445-d4d887dc6777)
+![image](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/290c8b01-6755-4c30-b419-e38a27585ff2)
+
 
 ## 3. Repository
 
