@@ -109,7 +109,7 @@ ___
 
 ___
 
-## Week 6
+## Week 7
 
 
 ### What did you do last week?
@@ -125,7 +125,7 @@ ___
 
 **Isis:** Prepare to do the workshop 2.
 
-**Sara:** Distribute worshop 2
+**Sara:** Distribute workshop 2
 
 **Santiago:** distribute the work task and prepare the workshop 2.
 
@@ -140,13 +140,13 @@ ___
 
 ___
 
-## Week 7
+## Week 8
 
 ### What did you do last week?
 
 **Isis:** 
 
-**Sara:** 
+**Sara:** Delivery points and requirements to be developed were defined
 
 **Santiago:** 
 
@@ -155,7 +155,7 @@ ___
 
 **Isis:** 
 
-**Sara:** 
+**Sara:** I am developing my assigned requirement
 
 **Santiago:** 
 
@@ -164,10 +164,118 @@ ___
 
 **Isis:** 
 
-**Sara:**
+**Sara:** Everything is clear
+
+**Santiago:** 
+
+## Week 9
+
+### What did you do last week?
+
+**Isis:** 
+
+**Sara:** I developed my assigned requirement
 
 **Santiago:** 
 
 
+### What are you going to do this week?
+
+**Isis:** 
+
+**Sara:** Meet with my colleagues to make the video for delivery 2 and points for delivery were improved.
+
+**Santiago:** 
 
 
+### Are there any obstacles in the way?
+
+**Isis:** 
+
+**Sara:** Everything is fine
+
+**Santiago:** 
+
+## Week 11
+
+### What did you do last week?
+
+**Isis:** 
+
+**Sara:** Delivery 2 is completed
+
+**Santiago:** 
+
+
+### What are you going to do this week?
+
+**Isis:** 
+
+**Sara:** I defined the points with my colleagues from delivery 3.
+
+**Santiago:** 
+
+
+### Are there any obstacles in the way?
+
+**Isis:** 
+
+**Sara:** Everything is fine
+
+**Santiago:** 
+
+## Week 12
+
+### What did you do last week?
+
+**Isis:** 
+
+**Sara:** Those responsible for each task and requirement were defined
+
+**Santiago:** 
+
+
+### What are you going to do this week?
+
+**Isis:** 
+
+**Sara:** Develop the option where the customer can make a request.
+
+**Santiago:** 
+
+
+### Are there any obstacles in the way?
+
+**Isis:** 
+
+**Sara:** Make queries in django sqllite3
+
+**Santiago:**
+
+## Week 13
+
+### What did you do last week?
+
+**Isis:** 
+
+**Sara:** Work on developing my requirement
+
+**Santiago:** 
+
+
+### What are you going to do this week?
+
+**Isis:** 
+
+**Sara:** Prepare to pitch and make visual improvements.
+
+**Santiago:** 
+
+
+### Are there any obstacles in the way?
+
+**Isis:** 
+
+**Sara:** Everything is fine
+
+**Santiago:**
