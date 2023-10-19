@@ -9,7 +9,7 @@
 ### 1.3 Data Model
 
 ## 2. Corporate Image
-# Logotype
+### Logotype
 
 ## 3. Repository
 
