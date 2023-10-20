@@ -4,6 +4,8 @@
 
 ### 1.1 Deployment Diagram
 
+![diagrama D 3](https://github.com/IsisAmaya/proyecto-agendame/assets/100328242/9021b250-2769-485e-b0b3-23a22def2363)
+
 ### 1.2 Component Diagram
 
 ### 1.3 Data Model
@@ -26,7 +28,7 @@
 
 ### Slogan
 
-## "¡Tus tareas, nuestros talentos!"
+## ¡Tus tareas, nuestros talentos!
 
 
 ![image](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/a4c89adf-6b81-426d-b445-d4d887dc6777)
@@ -47,6 +49,5 @@ https://github.com/IsisAmaya/proyecto-agendame
 
 ### 5.3 Retrospective
 
-## 4. Sprint Review
 
 
