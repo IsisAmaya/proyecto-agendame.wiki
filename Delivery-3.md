@@ -37,7 +37,7 @@
 
 ## 3. Repository
 
-https://github.com/IsisAmaya/proyecto-agendame
+[https://github.com/IsisAmaya/proyecto-agendame](Repository of the project Agendame)
 
 ## 4. Video
 
@@ -45,7 +45,7 @@ https://github.com/IsisAmaya/proyecto-agendame
 
 ### 5.1 Backlog
 
-https://github.com/users/IsisAmaya/projects/3
+[https://github.com/users/IsisAmaya/projects/3](Repository Backlog)
 
 ### 5.2 Weekly Meetings
 
