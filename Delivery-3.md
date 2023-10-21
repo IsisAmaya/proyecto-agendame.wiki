@@ -41,7 +41,7 @@
 
 ## 4. Video
 
-[video on Youtube of the delivery](https://youtu.be/I-yx0AZ88ik)
+[Video on Youtube of the delivery](https://youtu.be/I-yx0AZ88ik)
 
 ## 5. Project Management
 
