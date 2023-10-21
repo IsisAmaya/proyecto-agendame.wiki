@@ -144,7 +144,7 @@ ___
 
 ### What did you do last week?
 
-**Isis:** 
+**Isis:** Look at the delivery points and requirements and talk to my colleagues about it.
 
 **Sara:** Delivery points and requirements to be developed were defined
 
@@ -153,7 +153,7 @@ ___
 
 ### What are you going to do this week?
 
-**Isis:** 
+**Isis:** Research and learn key Django concepts to develop my requirements
 
 **Sara:** I am developing my assigned requirement
 
@@ -162,7 +162,7 @@ ___
 
 ### Are there any obstacles in the way?
 
-**Isis:** 
+**Isis:** The learning curve of Django concepts
 
 **Sara:** Everything is clear
 
@@ -172,7 +172,7 @@ ___
 
 ### What did you do last week?
 
-**Isis:** 
+**Isis:** Make my points of delivery 2
 
 **Sara:** I developed my assigned requirement
 
@@ -181,7 +181,7 @@ ___
 
 ### What are you going to do this week?
 
-**Isis:** 
+**Isis:** Finish some details of delivery 2
 
 **Sara:** Meet with my colleagues to make the video for delivery 2 and points for delivery were improved.
 
@@ -190,7 +190,7 @@ ___
 
 ### Are there any obstacles in the way?
 
-**Isis:** 
+**Isis:** No, none showed up
 
 **Sara:** Everything is fine
 
@@ -200,7 +200,7 @@ ___
 
 ### What did you do last week?
 
-**Isis:** 
+**Isis:** Review delivery 2
 
 **Sara:** Delivery 2 is completed
 
@@ -209,7 +209,7 @@ ___
 
 ### What are you going to do this week?
 
-**Isis:** 
+**Isis:** Finish doing workshop 3
 
 **Sara:** I defined the points with my colleagues from delivery 3.
 
@@ -218,7 +218,7 @@ ___
 
 ### Are there any obstacles in the way?
 
-**Isis:** 
+**Isis:** Understand the operation of the project given in workshop 3
 
 **Sara:** Everything is fine
 
@@ -228,7 +228,7 @@ ___
 
 ### What did you do last week?
 
-**Isis:** 
+**Isis:** Look at the points to develop for delivery 3
 
 **Sara:** Those responsible for each task and requirement were defined
 
@@ -237,7 +237,7 @@ ___
 
 ### What are you going to do this week?
 
-**Isis:** 
+**Isis:** Finish defining with my colleagues the work to be done for delivery 3
 
 **Sara:** Develop the option where the customer can make a request.
 
@@ -246,7 +246,7 @@ ___
 
 ### Are there any obstacles in the way?
 
-**Isis:** 
+**Isis:** I don't have any problem
 
 **Sara:** Make queries in django sqllite3
 
@@ -256,7 +256,7 @@ ___
 
 ### What did you do last week?
 
-**Isis:** 
+**Isis:** The development of the requirements for delivery 3 and some details of the documentation
 
 **Sara:** Work on developing my requirement
 
@@ -265,7 +265,7 @@ ___
 
 ### What are you going to do this week?
 
-**Isis:** 
+**Isis:** Finish delivery 3 and present the review
 
 **Sara:** Prepare to pitch and make visual improvements.
 
@@ -274,7 +274,7 @@ ___
 
 ### Are there any obstacles in the way?
 
-**Isis:** 
+**Isis:** Yes, the email API did not work as expected and I had to make last minute changes
 
 **Sara:** Everything is fine
 
