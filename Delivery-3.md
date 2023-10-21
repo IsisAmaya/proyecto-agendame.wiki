@@ -8,6 +8,9 @@
 
 ### 1.2 Component Diagram
 
+
+![266666325-fc276961-be7b-4ae6-9908-1ac96c6c8849](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/e3018835-7e22-47eb-9d84-e4d46fec6a67)
+
 ### 1.3 Data Model
 
 ![png-1](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/93aac2cd-a835-442b-aed5-04c743c17b60)
