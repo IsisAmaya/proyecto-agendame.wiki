@@ -39,3 +39,17 @@
 ### What should we stop doing(process issues ans bottlenecks)?
 * Combine jobs with little time left for delivery
 
+## Delivery 3
+
+### What should we continue doing(best practices)?
+* We should continue to communicate constantly and discuss the situations that arise regarding the project.
+
+### What should we start doing(process improvements)?
+
+* We should improve our knowledge of git
+* we should be more patient with each the work of other
+* We should find a balance between developing the project and making the delivery points
+* We should learn to organize time
+
+### What should we stop doing(process issues ans bottlenecks)?
+* We should stop fixing bugs at the last possible moment. We better verify in time that all the work is well done.
