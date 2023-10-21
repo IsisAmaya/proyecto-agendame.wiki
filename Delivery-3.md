@@ -41,6 +41,8 @@
 
 ## 4. Video
 
+[video on Youtube of the delivery](https://youtu.be/I-yx0AZ88ik)
+
 ## 5. Project Management
 
 ### 5.1 Backlog
