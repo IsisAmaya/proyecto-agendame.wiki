@@ -51,7 +51,10 @@
 
 ### 5.2 Weekly Meetings
 
+[Wekly Mentings of Agendame porject](https://github.com/IsisAmaya/proyecto-agendame/wiki/Weekly)
+
 ### 5.3 Retrospective
 
+[Restropectives of Agendame project](https://github.com/IsisAmaya/proyecto-agendame/wiki/Retrospectives)
 
 
