@@ -24,7 +24,7 @@
 |FR018|The system should track the service status.|No|
 |FR019|The system should provide the customer with the ability to search for a bar.|Yes|
 |FR020|After a user completes a service or transaction the system could provide the user with the ability to search that service in an own history.|No|
-|FR021|The system should be able to send an email from Gmail to customer and freelancer with a security code |Yes|
+|FR021|The system shall be able to send an email from Gmail to customer and freelancer with a security code |Yes|
 |FR022|The system shall provide the customer with the ability to edit their own profile.|Yes|
 
 
