@@ -2,6 +2,31 @@
 
 ## 1. Project requirements
 
+|Requirement identifier |Requirement|Developed (Yes / No)|
+|:----|:----|:----|
+|FR01|The system shall provide the customer with the ability to watch available freelancer information such as personal information, assistance support category, location, and availability.|Yes|
+|FR02|The system shall provide the freelancer with the ability to edit their own profile.|Yes|
+|FR03|The system shall provide the customer with the ability to filter by type of service.|No|
+|FR04|The system shall provide the customer with the ability to create an account-type freelancer with confidential data as Id card number, full name, date of birth, email, phone number, password, and today's picture.|Yes|
+|FR05|The system shall provide the customer with the ability to create an account-type customer with confidential data as Id card number, full name, password, email, phone number, date of birth, and today's picture.|Yes|
+|FR06|The system shall provide the administrator with the ability to create an account-type administrator with private data as Id code, full name, password, email, phone number, date of birthday, and picture.|No|
+|FR07|The system shall provide the freelancer with the ability to upload photos of previous work.|Yes|
+|FR08|The system shall provide the freelancer with the ability to watch their own availability in a calendar.|Yes|
+|FR09|The system shall provide the freelancer with the ability to edit their own availability in a calendar.|Yes|
+|FR010|The system shall provide the customer with the ability to create an order with date, place, and freelancer.|Yes|
+|FR011|The system shall provide the customer with the ability to rate service with optional feedback if and only if the customer has acquired a service from the freelancer.|No|
+|FR012|The system shall provide the user with the ability to watch a dashboard analytics of their account.|Yes|
+|FR013|The system should provide the user with the ability to reset the password with the user's email.|No|
+|FR014|The system should provide the administrator with the ability to management the system.|No|
+|FR015|After the user registers, the system should provide the user with the ability to sign into an account.|Yes|
+|FR016|The system should provide the user with the ability to send a notification of confirmation or cancellation or reservation with service information.|Yes|
+|FR017|The system should provide the user with the ability to watch an interactive map with available freelancers.|Yes|
+|FR018|The system should track the service status.|No|
+|FR019|The system should provide the customer with the ability to search for a bar.|Yes|
+|FR020|After a user completes a service or transaction the system could provide the user with the ability to search that service in an own history.|No|
+|FR021|The system should be able to send an email from Gmail to customer and freelancer with a security code |Yes|
+
+
 ## 2. Poster
 
 ## 3. System design
