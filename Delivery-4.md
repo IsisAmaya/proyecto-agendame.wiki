@@ -39,7 +39,8 @@
 
 ### 3.3 Deployment View
 
-![diagrama D 3](https://github.com/IsisAmaya/proyecto-agendame/assets/100328242/af67f516-e37f-487e-a38b-207a956bc466)
+![deployment V4-fotor-20231109183615](https://github.com/IsisAmaya/proyecto-agendame/assets/100328242/3e0414a3-6608-48b4-ab04-7becac53807d)
+
 
 ## 4. Usability analysis
 
