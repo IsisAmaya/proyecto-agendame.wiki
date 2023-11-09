@@ -652,7 +652,6 @@ href="file:///C:/Users/SMCARD~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -694,7 +693,6 @@ href="file:///C:/Users/SMCARD~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
 <!--[if gte mso 10]>
  /* Style Definitions */
  table.MsoNormalTable
