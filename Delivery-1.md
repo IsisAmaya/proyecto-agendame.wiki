@@ -108,7 +108,7 @@ For example: Google Maps Platform, Algolia Places API and Mapbox Geocoding API.
 
 Django does not offer native support for MongoDB, third-party libraries and engines can be used to enable communication. Some of the popular libraries that allow Django to integrate with MongoDB are "djongo" and "mongoengine".
 
-### 3.2. Funtions
+### 3.2. Functions
 
 * **FR01:** The system shall provide the customer with the ability to watch available freelancer information such as personal information, assistance support category, location and availability. 
 
