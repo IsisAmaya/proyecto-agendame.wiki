@@ -718,16 +718,12 @@ div.WordSection1
 <body lang=ES-CO style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-
-
 Comment / Observation | Possible   improvement action | Improvement   implementation    (Yes / No)
 -- | -- | --
 When there are errors in the password when logging in, no error   message is displayed. | Create an error message informing the user that the password is wrong | No
 The user suggests that the app have the ability to create a freelancer   review to build more credibility. | Create a review session where the user can rate the service | No
 In the freelancer availability option it is not very clear how the   calendar works to enter the agenda. | Create a message with instructions | Yes
 I am a client; my profile is not displayed nor are freelancers   automatically loaded. | Improve client interface and show freelancers initially | Yes
-
-
 
 <!--EndFragment-->
 </body>
