@@ -696,7 +696,6 @@ div.WordSection1
 -->
 </style>
 <!--[if gte mso 10]>
-<style>
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabla normal";
@@ -711,7 +710,7 @@ div.WordSection1
 	font-size:10.0pt;
 	font-family:"Times New Roman",serif;
 	mso-fareast-language:ES-MX;}
-</style>
+
 <![endif]-->
 </head>
 
