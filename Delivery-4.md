@@ -7,6 +7,7 @@
 ## 3. System design
 
 ### 3.1 Data Model
+![imagen](https://github.com/IsisAmaya/proyecto-agendame/assets/92750321/c603220d-31d9-444b-9dd0-e85fce6f2b08)
 
 ### 3.2 Implementation View 
 
