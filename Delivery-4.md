@@ -735,6 +735,7 @@ I am a client; my profile is not displayed nor are freelancers   automatically l
 ## 7. Project Management
 
 ### 7.1 Backlog
+[Repository Backlog](https://github.com/users/IsisAmaya/projects/3)
 
 ### 7.2 Weekly Meetings
 
