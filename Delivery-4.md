@@ -40,6 +40,8 @@
 
 ### 3.2 Implementation View 
 
+![Component Diagram](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/e3d038b8-34a2-424a-9058-6e21f2cbbea4)
+
 ### 3.3 Deployment View
 
 ![deployment V4-fotor-20231109183615](https://github.com/IsisAmaya/proyecto-agendame/assets/100328242/3e0414a3-6608-48b4-ab04-7becac53807d)
