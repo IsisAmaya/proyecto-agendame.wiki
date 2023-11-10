@@ -761,6 +761,8 @@ I am a client; my profile is not displayed nor are freelancers   automatically l
 
 ## 6. Video
 
+[Video Delivery 4](https://youtu.be/wjLUHCIqEJE)
+
 ## 7. Project Management
 
 ### 7.1 Backlog
