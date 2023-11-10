@@ -759,6 +759,8 @@ I am a client; my profile is not displayed nor are freelancers   automatically l
 
 ## 5. Repository
 
+[Repository of the project Agendame](https://github.com/IsisAmaya/proyecto-agendame)
+
 ## 6. Video
 
 [Video Delivery 4](https://youtu.be/wjLUHCIqEJE)
@@ -769,6 +771,8 @@ I am a client; my profile is not displayed nor are freelancers   automatically l
 [Repository Backlog](https://github.com/users/IsisAmaya/projects/3)
 
 ### 7.2 Weekly Meetings
+
+[Wekly Mentings of Agendame porject](https://github.com/IsisAmaya/proyecto-agendame/wiki/Weekly)
 
 ### 7.3 Retrospective
 
