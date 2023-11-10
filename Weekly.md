@@ -148,7 +148,7 @@ ___
 
 **Sara:** Delivery points and requirements to be developed were defined
 
-**Santiago:** 
+**Santiago:** Talk with my classmates about the project.
 
 
 ### What are you going to do this week?
@@ -157,7 +157,7 @@ ___
 
 **Sara:** I am developing my assigned requirement
 
-**Santiago:** 
+**Santiago:** I'm developing my requirement.
 
 
 ### Are there any obstacles in the way?
@@ -166,7 +166,7 @@ ___
 
 **Sara:** Everything is clear
 
-**Santiago:** 
+**Santiago:** Everything is fine.
 
 ## Week 9
 
@@ -176,7 +176,7 @@ ___
 
 **Sara:** I developed my assigned requirement
 
-**Santiago:** 
+**Santiago:** I developed my requirement.
 
 
 ### What are you going to do this week?
@@ -185,7 +185,7 @@ ___
 
 **Sara:** Meet with my colleagues to make the video for delivery 2 and points for delivery were improved.
 
-**Santiago:** 
+**Santiago:** Talk with my classmates about the delivery 2.
 
 
 ### Are there any obstacles in the way?
@@ -194,7 +194,7 @@ ___
 
 **Sara:** Everything is fine
 
-**Santiago:** 
+**Santiago:** No, everything is ok.
 
 ## Week 11
 
@@ -204,7 +204,7 @@ ___
 
 **Sara:** Delivery 2 is completed
 
-**Santiago:** 
+**Santiago:** Compled delivery 2.
 
 
 ### What are you going to do this week?
@@ -213,7 +213,7 @@ ___
 
 **Sara:** I defined the points with my colleagues from delivery 3.
 
-**Santiago:** 
+**Santiago:** I'm gonna to define the points of delevery 2 with my classmates.
 
 
 ### Are there any obstacles in the way?
@@ -222,7 +222,7 @@ ___
 
 **Sara:** Everything is fine
 
-**Santiago:** 
+**Santiago:** No, everythins is ok.
 
 ## Week 12
 
@@ -232,7 +232,7 @@ ___
 
 **Sara:** Those responsible for each task and requirement were defined
 
-**Santiago:** 
+**Santiago:** I talked with my classmates about delivery 3.
 
 
 ### What are you going to do this week?
@@ -241,7 +241,7 @@ ___
 
 **Sara:** Develop the option where the customer can make a request.
 
-**Santiago:** 
+**Santiago:** I'm going to development my part of the delivery 3.
 
 
 ### Are there any obstacles in the way?
@@ -250,7 +250,7 @@ ___
 
 **Sara:** Make queries in django sqllite3
 
-**Santiago:**
+**Santiago:** No, everything is fine.
 
 ## Week 13
 
@@ -260,7 +260,7 @@ ___
 
 **Sara:** Work on developing my requirement
 
-**Santiago:** 
+**Santiago:** I worked in my requirement.
 
 
 ### What are you going to do this week?
@@ -269,7 +269,7 @@ ___
 
 **Sara:** Prepare to pitch and make visual improvements.
 
-**Santiago:** 
+**Santiago:** I'm going to prepare our presentation.
 
 
 ### Are there any obstacles in the way?
@@ -278,7 +278,7 @@ ___
 
 **Sara:** Everything is fine
 
-**Santiago:**
+**Santiago:** No, everything is fine.
 
 ## Week 14
 
@@ -288,7 +288,7 @@ ___
 
 **Sara:** We review as a team what we can improve
 
-**Santiago:** 
+**Santiago:** We talked about delivery 3, retrospective.
 
 
 ### What are you going to do this week?
@@ -297,7 +297,7 @@ ___
 
 **Sara:** I created the account for deployment workshop
 
-**Santiago:** 
+**Santiago:** I'm going to prepare my Google Cloud account.
 
 
 ### Are there any obstacles in the way?
@@ -306,7 +306,7 @@ ___
 
 **Sara:** All very well
 
-**Santiago:**
+**Santiago:** No, everything is fine.
 
 ## Week 15
 
@@ -316,7 +316,7 @@ ___
 
 **Sara:** I did workshop 4
 
-**Santiago:** 
+**Santiago:** I did workshop 4
 
 
 ### What are you going to do this week?
@@ -325,7 +325,7 @@ ___
 
 **Sara:** We distribute the points of delivery 4 and we have a follow-up with the teacher
 
-**Santiago:** 
+**Santiago:** I'm going to talk with my classmates about delivery 4.
 
 
 ### Are there any obstacles in the way?
@@ -334,7 +334,7 @@ ___
 
 **Sara:** In the moment without obstacles
 
-**Santiago:**
+**Santiago:** No, everything is fine.
 
 ## Week 16
 
@@ -344,7 +344,7 @@ ___
 
 **Sara:** I thought about how to make my requirement assigned in the backlog
 
-**Santiago:** 
+**Santiago:** I talked with my classmates about delivery 4.
 
 
 ### What are you going to do this week?
@@ -353,7 +353,7 @@ ___
 
 **Sara:** I am developing the requirement and making my delivery point
 
-**Santiago:** 
+**Santiago:** I'm going to complete my part of delivery 4.
 
 
 ### Are there any obstacles in the way?
@@ -362,7 +362,7 @@ ___
 
 **Sara:** For me it is still difficult to make some queries in the database through objects
 
-**Santiago:**
+**Santiago:** For now, everything is fine.
 
 
 
