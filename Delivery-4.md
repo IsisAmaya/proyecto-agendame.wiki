@@ -30,6 +30,9 @@
 
 ## 2. Poster
 
+![Infographic Agendame](https://github.com/IsisAmaya/proyecto-agendame/assets/140922952/14392648-57a1-419c-8007-2570e96db21f)
+
+
 ## 3. System design
 
 ### 3.1 Data Model
