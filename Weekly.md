@@ -295,7 +295,7 @@ ___
 
 **Isis:** I am going to register in Google Cloud in preparation for the last workshop.
 
-**Sara:** 
+**Sara:** I created the account for deployment workshop
 
 **Santiago:** 
 
@@ -304,7 +304,7 @@ ___
 
 **Isis:** no, everything went well
 
-**Sara:** 
+**Sara:** All very well
 
 **Santiago:**
 
@@ -314,7 +314,7 @@ ___
 
 **Isis:** I did workshop 4
 
-**Sara:** 
+**Sara:** I did workshop 4
 
 **Santiago:** 
 
@@ -323,7 +323,7 @@ ___
 
 **Isis:** I will talk to my team about the last delivery
 
-**Sara:** 
+**Sara:** We distribute the points of delivery 4 and we have a follow-up with the teacher
 
 **Santiago:** 
 
@@ -332,7 +332,7 @@ ___
 
 **Isis:** no, the workshop was very clear and simple
 
-**Sara:** 
+**Sara:** In the moment without obstacles
 
 **Santiago:**
 
@@ -342,7 +342,7 @@ ___
 
 **Isis:** I did research on what I need to complete my project requirement for the last delivery
 
-**Sara:** 
+**Sara:** I thought about how to make my requirement assigned in the backlog
 
 **Santiago:** 
 
@@ -351,7 +351,7 @@ ___
 
 **Isis:** complete the document of the last delivery
 
-**Sara:** 
+**Sara:** I am developing the requirement and making my delivery point
 
 **Santiago:** 
 
@@ -360,7 +360,7 @@ ___
 
 **Isis:** It have been difficult for me to install the library I need for the last requirement
 
-**Sara:** 
+**Sara:** For me it is still difficult to make some queries in the database through objects
 
 **Santiago:**
 
