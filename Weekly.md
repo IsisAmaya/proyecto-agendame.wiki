@@ -279,3 +279,90 @@ ___
 **Sara:** Everything is fine
 
 **Santiago:**
+
+## Week 14
+
+### What did you do last week?
+
+**Isis:** My team and I did the sprint review of delivery 3 of the project
+
+**Sara:**  
+
+**Santiago:** 
+
+
+### What are you going to do this week?
+
+**Isis:** I am going to register in Google Cloud in preparation for the last workshop.
+
+**Sara:** 
+
+**Santiago:** 
+
+
+### Are there any obstacles in the way?
+
+**Isis:** no, everything went well
+
+**Sara:** 
+
+**Santiago:**
+
+## Week 15
+
+### What did you do last week?
+
+**Isis:** I did workshop 4
+
+**Sara:** 
+
+**Santiago:** 
+
+
+### What are you going to do this week?
+
+**Isis:** I will talk to my team about the last delivery
+
+**Sara:** 
+
+**Santiago:** 
+
+
+### Are there any obstacles in the way?
+
+**Isis:** no, the workshop was very clear and simple
+
+**Sara:** 
+
+**Santiago:**
+
+## Week 16
+
+### What did you do last week?
+
+**Isis:** I did research on what I need to complete my project requirement for the last delivery
+
+**Sara:** 
+
+**Santiago:** 
+
+
+### What are you going to do this week?
+
+**Isis:** complete the document of the last delivery
+
+**Sara:** 
+
+**Santiago:** 
+
+
+### Are there any obstacles in the way?
+
+**Isis:** It have been difficult for me to install the library I need for the last requirement
+
+**Sara:** 
+
+**Santiago:**
+
+
+
