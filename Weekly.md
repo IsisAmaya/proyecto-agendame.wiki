@@ -286,7 +286,7 @@ ___
 
 **Isis:** My team and I did the sprint review of delivery 3 of the project
 
-**Sara:**  
+**Sara:** We review as a team what we can improve
 
 **Santiago:** 
 
