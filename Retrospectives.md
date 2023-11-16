@@ -53,3 +53,17 @@
 
 ### What should we stop doing(process issues ans bottlenecks)?
 * We should stop fixing bugs at the last possible moment. We better verify in time that all the work is well done.
+
+## Delivery 4
+
+### What should we continue doing(best practices)?
+* We should continue to have clear commitments and objectives.
+
+### What should we start doing(process improvements)?
+
+* We should always take into account other points of view in our project.
+* We should learn to organize time
+* We should continue checking the spelling in detail.
+
+### What should we stop doing(process issues ans bottlenecks)?
+* We should review all the functionalities of the application before uploading them to git and damaging the work of other colleagues.
